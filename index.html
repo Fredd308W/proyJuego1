@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juegos Web</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- MENÚ PRINCIPAL -->
+    <div id="menu" class="menu">
+        <h1>🎮 Juegos Disponibles</h1>
+        <button onclick="mostrarTotito()">Jugar Totito</button>
+        <button onclick="mostrarSerpiente()">Jugar Serpiente</button>
+    </div>
+
+    <!-- TOTITO -->
+    <div id="totito" class="oculto">
+        <h1 class="titulo-juego">Totito</h1>
+        <div id="board" class="board"></div>
+        <button class="volver" onclick="volverMenu()">Volver al Menú</button>
+    </div>
+
+    <!-- SERPIENTE -->
+    <div id="serpiente" class="oculto">
+        <h1 class="titulo-juego">Juego de la Serpiente</h1>
+
+        <div class="snake-container">
+            <canvas id="snakeCanvas" width="400" height="400"></canvas>
+        </div>
+
+        <button id="startSnake" class="btn-start">Iniciar Juego</button>
+
+        <button class="volver" onclick="volverMenu()">Volver al Menú</button>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
